@@ -1,0 +1,8 @@
+{
+  "name": "ykshane-download-site",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vercel dev" },
+  "dependencies": { "@vercel/blob": "^2.0.0" },
+  "devDependencies": { "vercel": "^48.0.0" }
+}
